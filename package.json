@@ -9,7 +9,7 @@
     "playground": "nodemon src/playground.js",
     "lint": "eslint .",
     "test": "jest",
-    "test:w": "jest --watchAll"
+    "test:w": "jest --watch"
   },
   "keywords": [],
   "author": "",
